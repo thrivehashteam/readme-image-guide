@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thrivehashteam.github.io/readme-image-guide/sitemap.xml

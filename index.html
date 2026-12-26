@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Images in a README: Formats, Sizes and Markdown That Works</title>
+<meta name="description" content="Add images in a README that load fast and stay sharp. See GitHub&#x27;s size limits, which format to pick, tested file weights, and markdown you can copy.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<link rel="canonical" href="https://thrivehashteam.github.io/readme-image-guide/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://thrivehashteam.github.io/readme-image-guide/">
+<meta property="og:title" content="Images in a README: Formats, Sizes and Markdown That Works">
+<meta property="og:description" content="Add images in a README that load fast and stay sharp. See GitHub&#x27;s size limits, which format to pick, tested file weights, and markdown you can copy.">
+<meta property="og:image" content="https://thrivehashteam.github.io/readme-image-guide/readme-hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#14261f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314261f'/%3E%3Cpath d='M8 23 16 8l8 15' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=Marcellus&display=swap">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://thepngtojpg.com/#organization", "name": "PNG2JPG", "url": "https://thepngtojpg.com"}, {"@type": "Article", "headline": "How should you add images in a README?", "description": "Add images in a README that load fast and stay sharp. See GitHub's size limits, which format to pick, tested file weights, and markdown you can copy.", "image": "https://thrivehashteam.github.io/readme-image-guide/readme-hero.jpg", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "en-US", "mainEntityOfPage": "https://thrivehashteam.github.io/readme-image-guide/", "author": {"@id": "https://thepngtojpg.com/#organization"}, "publisher": {"@id": "https://thepngtojpg.com/#organization"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What size should README images be?", "acceptedAnswer": {"@type": "Answer", "text": "Aim for 250 KB or less and about 750 to 1,000 pixels wide. That matches the standard GitHub's docs team uses for its own screenshots. Logos can be far smaller."}}, {"@type": "Question", "name": "Why is my README image not showing?", "acceptedAnswer": {"@type": "Answer", "text": "The path or the letter case is usually wrong. GitHub treats Logo.png and logo.png as different files. Check that the file was pushed to the same branch as well."}}, {"@type": "Question", "name": "Can I use WebP in a README?", "acceptedAnswer": {"@type": "Answer", "text": "You can commit a WebP file and link to it, and current browsers will show it. It isn't on GitHub's list for drag and drop. PNG is safer if other sites copy your README."}}, {"@type": "Question", "name": "How do I center an image in GitHub markdown?", "acceptedAnswer": {"@type": "Answer", "text": "Wrap an img tag in a paragraph or div with align set to center. Plain markdown has no option for it. Keep a blank line before and after the HTML."}}, {"@type": "Question", "name": "Is it better to host images outside the repository?", "acceptedAnswer": {"@type": "Answer", "text": "No, keep them in the repository in most cases. An outside host can delete or change the file. A relative path also works in forks and old versions."}}, {"@type": "Question", "name": "Should I use a GIF or a video for a demo?", "acceptedAnswer": {"@type": "Answer", "text": "Use a short MP4 for anything over a few seconds. It is usually smaller and clearer than a GIF. A GIF plays by itself, which suits a quick loop."}}, {"@type": "Question", "name": "Does deleting a large image shrink my repository?", "acceptedAnswer": {"@type": "Answer", "text": "No, the old file stays in the Git history. New clones still download it. Only a history rewrite removes it, and that affects everyone on the project."}}, {"@type": "Question", "name": "What is a relative path?", "acceptedAnswer": {"@type": "Answer", "text": "A relative path points to a file from the current file's place. For example, docs/images/home.png starts in the README's own folder. It needs no web address."}}]}]}</script>
+<style>:root{--d:#14261f;--c:#8fe0b0;--t:#f1f6f3}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:#fff;color:#1f2124;font:1.0625rem/1.7 'Hanken Grotesk','Segoe UI',system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1160px;margin:auto;padding-inline:max(20px,4vw)}a{color:#7a5510;text-underline-offset:3px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--c);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:10px 16px;z-index:9}
+h1,h2,h3{line-height:1.15;text-wrap:balance;letter-spacing:-.015em;color:var(--d)}
+.btn{display:inline-block;background:var(--c);color:#17140c;font-weight:700;text-decoration:none;padding:12px 22px;border-radius:6px;line-height:1.3}.btn:hover{filter:brightness(1.12)}.big{font-size:1.15rem;padding:16px 30px}
+.top{position:sticky;top:0;background:#fff;border-bottom:1px solid #e4e1d9;z-index:5}.top .w{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:11px}
+.brand{margin:0;line-height:1.25}.brand b{display:block;color:var(--d);font-weight:800}.brand span{font-size:.9rem;color:#5c5e62}.top .btn{padding:10px 18px;flex:none}
+.hero{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);background:var(--d);color:#fff}
+.copy{padding:clamp(36px,5vw,76px) clamp(20px,4vw,60px) clamp(36px,5vw,76px) max(20px,calc((100vw - 1160px)/2 + 46px))}
+.hero h1{color:#fff;font-size:clamp(2rem,3.7vw,3.15rem);font-weight:800;margin:0 0 20px;line-height:1.08}.lead{font-size:1.18rem;line-height:1.6;margin:0;max-width:56ch}
+.go{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;margin:28px 0 22px}.alt{color:#fff;font-weight:600}.by{margin:0;font-size:.92rem;opacity:.85}
+.hero img{width:100%;height:100%;min-height:300px;object-fit:cover;display:block}
+.facts{margin:0;background:var(--t);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:24px max(20px,calc((100vw - 1160px)/2 + 46px));gap:20px 28px}
+.facts div{display:flex;flex-direction:column-reverse;justify-content:flex-end}.facts dd{margin:0;font-size:1.5rem;font-weight:800;color:var(--d);line-height:1.2}.facts dt{font-size:.97rem;color:#4b4d50}
+.cols{display:grid;grid-template-columns:250px minmax(0,720px);gap:clamp(32px,6vw,88px);padding-block:52px 72px}
+.toc{position:sticky;top:92px;align-self:start;max-height:calc(100vh - 110px);overflow:auto;font-size:.95rem;line-height:1.4}.toc summary{font-weight:700;color:var(--d);cursor:pointer}
+.toc ol{list-style:none;margin:12px 0 0;padding:0}.toc li{margin:0}.toc a{display:block;padding:7px 0;color:#4b4d50;text-decoration:none}.toc a:hover{color:#7a5510;text-decoration:underline}
+.prose section+section{margin-top:52px}.prose h2{font-size:clamp(1.55rem,2.6vw,2rem);font-weight:800;margin:0 0 16px}.prose h3{font-size:1.2rem;font-weight:700;margin:28px 0 8px}
+p{margin:0 0 16px}ul,ol{padding-left:1.35rem;margin:0 0 20px}li{margin-bottom:8px}li::marker{color:var(--c);font-weight:700}
+.tw{margin:24px 0 28px;overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:1rem;line-height:1.45}caption{text-align:left;color:#5c5e62;font-size:.92rem;padding-bottom:10px}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid #dcdad3;vertical-align:top}thead th{background:var(--d);color:#fff;font-weight:600}tbody th{font-weight:700;color:var(--d)}tbody tr:nth-child(even){background:var(--t)}
+blockquote{margin:20px 0;padding:20px 24px;background:var(--t);border-radius:8px}blockquote p{margin:0}
+figure{margin:32px 0}figure img{width:100%;height:auto;border-radius:8px;display:block}figcaption{font-size:.92rem;color:#5c5e62;padding-top:10px}
+.prose details{border-bottom:1px solid #dcdad3;padding:16px 0}.prose summary{font-weight:700;cursor:pointer;color:var(--d);font-size:1.08rem}.prose details p{margin:10px 0 0}
+.book{background:var(--d);color:#fff}.book .w{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);padding-block:clamp(48px,6vw,80px);align-items:center}
+.book h2{color:#fff;font-size:clamp(1.8rem,3.4vw,2.6rem);font-weight:800;margin:0 0 14px}.book p{font-size:1.12rem;max-width:54ch;margin-bottom:26px}.book .small{font-size:.95rem;opacity:.9;margin:18px 0 0}
+.send{background:#fff;color:#1f2124;border-radius:10px;padding:28px 30px}.send h3{margin:0 0 14px;font-size:1.25rem}.send ol{margin:0}.send li:last-child{margin:0}
+footer{background:#fff;padding-block:32px;font-size:.95rem;color:#4b4d50}footer p{margin:0 0 6px}.stick{display:none}
+@media(max-width:960px){.hero,.cols,.book .w{grid-template-columns:minmax(0,1fr)}.copy{padding-inline:max(20px,4vw)}.hero img{aspect-ratio:16/9;height:auto;min-height:0}.toc{position:static;max-height:none;border-block:1px solid #dcdad3;padding:14px 0}.facts{grid-template-columns:repeat(2,minmax(0,1fr));padding-inline:max(20px,4vw)}.cols{gap:32px;padding-top:28px}}
+@media(max-width:600px){.top .btn{display:none}.stick{display:block;position:sticky;bottom:0;background:var(--c);color:#17140c;text-align:center;font-weight:700;text-decoration:none;padding:15px;z-index:5}
+thead{position:absolute;left:-9999px}tbody tr{display:block;padding:12px 14px;border-bottom:1px solid #dcdad3}tbody th,td{display:flex;justify-content:space-between;gap:16px;border:0;padding:4px 0;text-align:right}tbody th{font-size:1.08rem;text-align:left}td::before{content:attr(data-l);color:#5c5e62;text-align:left}td:empty::after{content:"________"}caption{display:block}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+h1,h2,.hero h1,.prose h2,.book h2{font-family:Marcellus,Georgia,serif;font-weight:400;letter-spacing:0}
+.hero h1{font-size:clamp(2.1rem,4vw,3.4rem);line-height:1.12}.prose h2{font-size:clamp(1.7rem,2.9vw,2.25rem)}
+.facts dd{font-family:Marcellus,Georgia,serif;font-weight:400;font-size:1.75rem}
+.brand b{font-family:Marcellus,Georgia,serif;font-weight:400;font-size:1.2rem}
+.hero a:focus-visible,.book a:focus-visible{outline-color:#fff}li::marker{color:#7a5510}a:focus-visible,summary:focus-visible{outline-color:#7a5510}
+
+/* charts must never be cropped */
+.hero img{object-fit:contain!important;object-position:center!important}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="w"><p class="brand"><b>Image File Guides</b><span>Pictures in project docs</span></p><a class="btn" href="#book">Open the tool</a></div></header>
+<main id="main"><article>
+<header class="hero"><div class="copy"><h1>How should you add images in a README?</h1><p class="lead">Keep images in a README inside the repository, use a relative path, and stay under 250 KB each. Pick PNG for screenshots, SVG for logos and JPG for photos. GitHub accepts pictures up to 10 MB in the editor, but heavy files slow every visit and stay in your Git history.</p>
+<p class="go"><a class="btn" href="#book">See the next step</a><a class="alt" href="#what-image-limits-does-github-set">Read the guide</a></p>
+<p class="by">By PNG2JPG, made by Thrivehash. Checked <time datetime="2026-12-26">December 26, 2026</time></p></div>
+<img src="readme-hero.jpg" alt="Bar chart of one screenshot at 487 KB as a full PNG and 157 KB with 256 colors" width="1200" height="675" fetchpriority="high"></header>
+<dl class="facts"><div><dt>image limit when you drag and drop</dt><dd>10 MB</dd></div><div><dt>target used by GitHub's own docs</dt><dd>250 KB</dd></div><div><dt>saved on our test screenshot</dt><dd>68%</dd></div><div><dt>widest screenshot GitHub Docs uses</dt><dd>1000 px</dd></div></dl>
+<div class="w cols"><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol><li><a href="#what-image-limits-does-github-set">What image limits does GitHub set?</a></li><li><a href="#which-format-should-you-use">Which format should you use?</a></li><li><a href="#how-do-you-write-the-markdown">How do you write the markdown?</a></li><li><a href="#how-do-you-keep-a-screenshot-small-and-readable">How do you keep a screenshot small and readable?</a></li><li><a href="#should-a-logo-be-svg-or-png">Should a logo be SVG or PNG?</a></li><li><a href="#how-do-you-support-dark-mode">How do you support dark mode?</a></li><li><a href="#are-gifs-a-good-way-to-show-a-demo">Are GIFs a good way to show a demo?</a></li><li><a href="#what-makes-alt-text-useful">What makes alt text useful?</a></li><li><a href="#how-do-you-fix-images-that-are-already-too-big">How do you fix images that are already too big?</a></li><li><a href="#questions">Common questions</a></li></ol></details></nav>
+<div class="prose">
+<p>A README is the front door of a project. A clear screenshot tells a visitor more in two seconds than a paragraph can. A broken image or a ten second wait does the opposite.</p>
+<p>Pictures also behave differently in Git than on a normal website. Delete a large one and it still sits in the history. That is why size matters before the first commit, not after.</p>
+<section aria-labelledby="what-image-limits-does-github-set">
+<h2 id="what-image-limits-does-github-set">What image limits does GitHub set?</h2>
+<p>GitHub allows images and GIFs up to 10 MB when you drag them into a comment or the web editor. A file added to a repository through the browser can be up to 25 MiB. Git warns you above 50 MiB, and GitHub blocks files over 100 MiB. Your own target should be far lower.</p>
+<p>GitHub's own docs team uses a tight standard for screenshots. They ask for PNG, 750 to 1,000 pixels wide, and 250 KB or less. That is a sensible rule for any project, because it comes from the team that writes GitHub's help pages.</p>
+<p>Repository size counts too. GitHub suggests staying under 1 GB, and strongly advises less than 5 GB. A few dozen raw screen captures won't break that. A folder of design exports might.</p>
+</section>
+<section aria-labelledby="which-format-should-you-use">
+<h2 id="which-format-should-you-use">Which format should you use?</h2>
+<p>Use PNG for screenshots, SVG for logos and diagrams, JPG for photos and GIF only for short demos. The right choice keeps text sharp and files light. Drag and drop on GitHub accepts PNG, GIF, JPG and SVG. WebP isn't on that list, so commit the file and test it instead.</p>
+<p>Our test files show why one format never wins every time.</p>
+<div class="tw"><table><caption>File sizes from our own test in Chrome, December 2026</caption><thead><tr><th scope="col">Picture</th><th scope="col">Full PNG</th><th scope="col">JPG at 90</th><th scope="col">PNG with 256 colors</th><th scope="col">Best pick</th></tr></thead><tbody><tr><th scope="row">Screenshot, 1920 x 1080</th><td data-l="Full PNG">487 KB</td><td data-l="JPG at 90">210 KB</td><td data-l="PNG with 256 colors">157 KB</td><td data-l="Best pick">PNG with 256 colors</td></tr><tr><th scope="row">Flat logo, 1000 x 1000</th><td data-l="Full PNG">79 KB</td><td data-l="JPG at 90">43 KB</td><td data-l="PNG with 256 colors">10 KB</td><td data-l="Best pick">SVG, or PNG with 256 colors</td></tr><tr><th scope="row">Photo, 2400 x 1500</th><td data-l="Full PNG">2,205 KB</td><td data-l="JPG at 90">280 KB</td><td data-l="PNG with 256 colors">719 KB</td><td data-l="Best pick">JPG</td></tr></tbody></table></div>
+<p>Look at the screenshot row. The reduced PNG beat the JPG and kept its letters clean. JPG is built for soft changes in color, such as skin and sky. Hard edges, like text on a white panel, are its weak spot.</p>
+<figure><img src="readme-chart.jpg" alt="Bar chart of a flat logo saved as PNG, JPG, WebP and a reduced color PNG" width="1200" height="675" loading="lazy" decoding="async"><figcaption>One flat logo, four formats. The reduced color PNG was the smallest.</figcaption></figure>
+</section>
+<section aria-labelledby="how-do-you-write-the-markdown">
+<h2 id="how-do-you-write-the-markdown">How do you write the markdown?</h2>
+<p>Write an exclamation mark, the description in square brackets and the path in round brackets. A relative path is best because it works on every branch and in every fork. Use an HTML image tag only when you need to set a width. GitHub renders both.</p>
+<p>The basic form looks like this: <strong>![Settings page with dark mode on](docs/images/settings.png)</strong>. Keep the folder name short and all lower case. GitHub treats Settings.png and settings.png as two different files, although Windows does not. That one detail breaks many images after a push.</p>
+<p>Follow these steps:</p>
+<ol><li><strong>Make a folder</strong> called docs/images in the project.</li><li><strong>Name files by content,</strong> such as login-error.png.</li><li><strong>Add the line</strong> in the README where the picture helps.</li><li><strong>Push to a branch</strong> and open the page on GitHub.</li><li><strong>Check it on a phone,</strong> since many visitors read there.</li></ol>
+<p>Two shots side by side need a small table or two img tags on one line. Give each a width of about 45 percent. Phones shrink them, so keep the text in each picture large. If both contain fine detail, stack them instead.</p>
+<p>Need a smaller display size? Use an img tag with a width of 600 and no height. The browser then keeps the shape. This changes only how the picture looks. The full file still downloads, so resize it first.</p>
+</section>
+<section aria-labelledby="how-do-you-keep-a-screenshot-small-and-readable">
+<h2 id="how-do-you-keep-a-screenshot-small-and-readable">How do you keep a screenshot small and readable?</h2>
+<p>Capture only the part that matters, then cut the colors. Our full screen capture was 487 KB as a normal PNG. With 256 colors it fell to 157 KB, which is 68 percent less. Text stayed crisp, because letters and panels use few colors anyway.</p>
+<p>A screenshot is a poor way to share code. Nobody can copy it, search it or read it aloud with a screen reader. Put commands in a code block. Save pictures for layout, charts and results.</p>
+<p>These habits help:</p>
+<ul><li><strong>Crop hard.</strong> One dialog beats a whole desktop.</li><li><strong>Zoom the app to 125 percent</strong> before you capture, so text survives on phones.</li><li><strong>Hide private data.</strong> Check tabs, email addresses, tokens and file paths.</li><li><strong>Use one theme</strong> across all shots.</li><li><strong>Keep the width at 1,000 pixels</strong> or less for a full column.</li></ul>
+<p>Blur isn't a safe way to hide a password or a key. Cover it with a solid box, then flatten the image. If a real key was ever committed, change the key. Deleting the picture won't remove it from history.</p>
+</section>
+<section aria-labelledby="should-a-logo-be-svg-or-png">
+<h2 id="should-a-logo-be-svg-or-png">Should a logo be SVG or PNG?</h2>
+<p>A logo should be SVG when you have the original drawing. It stays sharp on every screen, and a simple mark often weighs only a few kilobytes. If all you have is a flat PNG, you can <a href="https://thepngtojpg.com/convert/png-to-svg">trace a PNG logo</a> into shapes. Results are good on solid colors and poor on photos or soft shadows.</p>
+<p>Open the traced file and look closely before you commit it. Thin lines can wobble. Small text may turn into odd shapes, so type it again in a vector editor. For a detailed badge, a reduced PNG is the honest choice.</p>
+<p>GitHub shows SVG files but doesn't run scripts or animation inside them. Fonts are another trap. Text in an SVG falls back to a different font if the visitor lacks yours. Convert the text to outlines first.</p>
+</section>
+<section aria-labelledby="how-do-you-support-dark-mode">
+<h2 id="how-do-you-support-dark-mode">How do you support dark mode?</h2>
+<p>Use the HTML picture element with one source for dark mode and one for light. GitHub supports the prefers-color-scheme media feature in markdown. A black logo on a clear background vanishes on a dark page. Two versions fix that.</p>
+<p>If two files feel like too much, choose one of these:</p>
+<ul><li><strong>Add a white outline</strong> around a dark mark.</li><li><strong>Put the logo on a solid tile,</strong> so the page color never touches it.</li><li><strong>Use a mid tone color</strong> that reads on both backgrounds.</li></ul>
+<p>Test it by switching your own GitHub theme. It takes a few seconds and catches the most common logo mistake.</p>
+</section>
+<section aria-labelledby="are-gifs-a-good-way-to-show-a-demo">
+<h2 id="are-gifs-a-good-way-to-show-a-demo">Are GIFs a good way to show a demo?</h2>
+<p>GIFs work for a demo under about ten seconds, but they get heavy fast. The format holds only 256 colors per frame and compresses motion badly. GitHub caps them at 10 MB. A short MP4 is usually smaller and sharper, and GitHub lets you attach MP4, MOV and WebM files.</p>
+<p>Keep any demo tight. Show one task from start to finish. Cut the pauses. Drop to 10 or 12 frames per second, and shrink the window before you record. If a still image makes the same point, use the still.</p>
+<p>Remember people who turn motion off or use a screen reader. Describe the steps in a line of text below the demo.</p>
+</section>
+<section aria-labelledby="what-makes-alt-text-useful">
+<h2 id="what-makes-alt-text-useful">What makes alt text useful?</h2>
+<p>Useful alt text says what the reader should learn from the picture. "Screenshot" tells them nothing. "Results table with two failed tests in red" gives them the point. Keep it to one sentence, and skip words like "image of".</p>
+<p>Alt text also appears when a picture fails to load. That happens on slow networks, on package sites that mirror your README, and behind company firewalls. A mirror may not follow relative paths, so use a full address for the main image if you publish a package.</p>
+<p>A simple test works well. Read the README aloud without looking at the pictures. If a step no longer makes sense, the text is missing something that only the image says.</p>
+<p>Old pictures cause quiet harm as well. When a button moves, the shot becomes wrong. Review them at each major release, and delete any that no longer help.</p>
+</section>
+<section aria-labelledby="how-do-you-fix-images-that-are-already-too-big">
+<h2 id="how-do-you-fix-images-that-are-already-too-big">How do you fix images that are already too big?</h2>
+<p>Replace the file with a smaller one under the same name, and the page gets faster at once. The old version stays in Git history, so clones don't shrink. For most projects that's fine. Rewriting history is a serious step, because every contributor has to clone again.</p>
+<p>Start with the largest files. List the pictures by size, then work down until each is under 250 KB. The advice that helps you <a href="https://image-weight-guide.web.app/">cut web page weight</a> applies here too, since a README is a web page. Sending a design draft to a teammate instead? Check the <a href="https://photos-by-email.pages.dev/">email attachment limits</a> before you attach it.</p>
+<p>Then stop the problem from coming back. Add one line to your contributing guide with the width, the format and the KB target. Good images in a README are small, current and easy to describe.</p>
+</section>
+<section aria-labelledby="questions"><h2 id="questions">Common questions</h2>
+<details><summary>What size should README images be?</summary><p>Aim for 250 KB or less and about 750 to 1,000 pixels wide. That matches the standard GitHub's docs team uses for its own screenshots. Logos can be far smaller.</p></details>
+<details><summary>Why is my README image not showing?</summary><p>The path or the letter case is usually wrong. GitHub treats Logo.png and logo.png as different files. Check that the file was pushed to the same branch as well.</p></details>
+<details><summary>Can I use WebP in a README?</summary><p>You can commit a WebP file and link to it, and current browsers will show it. It isn't on GitHub's list for drag and drop. PNG is safer if other sites copy your README.</p></details>
+<details><summary>How do I center an image in GitHub markdown?</summary><p>Wrap an img tag in a paragraph or div with align set to center. Plain markdown has no option for it. Keep a blank line before and after the HTML.</p></details>
+<details><summary>Is it better to host images outside the repository?</summary><p>No, keep them in the repository in most cases. An outside host can delete or change the file. A relative path also works in forks and old versions.</p></details>
+<details><summary>Should I use a GIF or a video for a demo?</summary><p>Use a short MP4 for anything over a few seconds. It is usually smaller and clearer than a GIF. A GIF plays by itself, which suits a quick loop.</p></details>
+<details><summary>Does deleting a large image shrink my repository?</summary><p>No, the old file stays in the Git history. New clones still download it. Only a history rewrite removes it, and that affects everyone on the project.</p></details>
+<details><summary>What is a relative path?</summary><p>A relative path points to a file from the current file's place. For example, docs/images/home.png starts in the README's own folder. It needs no web address.</p></details>
+</section></div></div>
+<section class="book" id="book" aria-labelledby="book-h"><div class="w"><div><h2 id="book-h">Trim the screenshot before you commit it</h2><p>Set how many colors to keep, or type a target size in KB. The transparent background stays. The file never leaves your browser, so an unreleased screen stays private. Do this once, and images in a README won't weigh down each clone.</p><a class="btn big" href="https://thepngtojpg.com/tool/compress-png">Compress a PNG screenshot</a><p class="small">Free, with no account and no watermark. Files stay in your browser.</p></div>
+<div class="send"><h3>How it works</h3><ol><li>Drop in one picture or a whole folder</li><li>Pick a quality level or a size in KB</li><li>Compare the new file with the first one</li><li>Download it and keep your original</li></ol></div></div></section>
+</article></main>
+<footer><div class="w"><p><b>Image File Guides</b> is published by PNG2JPG, a free browser tool made by Thrivehash.</p><p>Limits and test results were checked on December 26, 2026. Rules can change, so confirm yours with the official page.</p></div></footer>
+<a class="stick" href="#book">Open the tool</a>
+<script>if(innerWidth<960)document.querySelector('.toc details').removeAttribute('open')</script>
+</body>
+</html>
